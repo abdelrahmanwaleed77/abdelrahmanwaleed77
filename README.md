@@ -1,7 +1,7 @@
 # Hi, I’m Abdelrahman Waleed
 
 **IT support · Networking · DevOps trainee**  
-Giza, Egypt · [Portfolio](https://abdelrahman-waleed17-portfolio.abdelwahab-k-9684.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/abdelrahmanwaleed17/)
+Giza, Egypt · [Portfolio](https://abdelrahmanwaleed.pages.dev) · [LinkedIn](https://www.linkedin.com/in/abdelrahmanwaleed17/)
 
 I work in IT support at Value Group and study Network Technology at October 6 University. My labs focus on the path from a client device to a service, from DHCP and DNS to routing and access control.
 
